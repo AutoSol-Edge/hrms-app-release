@@ -1,0 +1,8 @@
+{
+  "latestVersion": "1.1.2",
+  "downloadUrl": "https://github.com/AutoSol-Edge/hrms-app-release/releases/download/test-v1.1.2-2/automationsolutions-v1.1.2.apk",
+  "changelog": "TEST run 2",
+  "features": [
+    "Test release, not a real build"
+  ]
+}
